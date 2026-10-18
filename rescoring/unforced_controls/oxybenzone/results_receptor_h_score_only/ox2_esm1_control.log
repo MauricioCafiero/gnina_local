@@ -1,0 +1,89 @@
+              _             
+             (_)            
+   __ _ _ __  _ _ __   __ _ 
+  / _` | '_ \| | '_ \ / _` |
+ | (_| | | | | | | | | (_| |
+  \__, |_| |_|_|_| |_|\__,_|
+   __/ |                    
+  |___/                     
+
+gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+gnina is based on smina and AutoDock Vina.
+Please cite appropriately.
+
+WARNING: No GPU detected. CNN scoring will be slow.
+Recommend running with single model (--cnn fast)
+or without cnn scoring (--cnn_scoring=none).
+
+Commandline: /home/cafierom/python_linux/gnina/bin/gnina.bin --score_only -r ox2_esm1_control/receptor_h.pdb -l ox2_esm1_control/poses_with_reference.sdf -o results_receptor_h_score_only/ox2_esm1_control_scored.sdf --seed 42
+## Name gauss(o=0,_w=0.5,_c=8) gauss(o=3,_w=2,_c=8) repulsion(o=0,_c=8) hydrophobic(g=0.5,_b=1.5,_c=8) non_dir_h_bond(g=-0.7,_b=0,_c=8) num_tors_div
+Affinity: -3.62528 (kcal/mol)
+CNNscore: 0.31761 
+CNNaffinity: 3.11122
+CNNvariance: 0.38354
+Intramolecular energy: -0.41698
+Term values, before weighting:
+## ox2_esm1_control_pose0_reference 35.93977 463.26462 0.89349 31.83218 0.38849 0.00000
+Affinity: -6.06036 (kcal/mol)
+CNNscore: 0.58726 
+CNNaffinity: 3.32597
+CNNvariance: 0.51810
+Intramolecular energy: -0.68633
+Term values, before weighting:
+## ox2_esm1_control_pose1 67.05328 534.00946 1.25220 48.02826 2.30158 0.00000
+Affinity: -5.74141 (kcal/mol)
+CNNscore: 0.33603 
+CNNaffinity: 3.04915
+CNNvariance: 0.72611
+Intramolecular energy: -0.75211
+Term values, before weighting:
+## ox2_esm1_control_pose2 62.71690 557.98212 1.74567 51.34834 2.22328 0.00000
+Affinity: -5.58682 (kcal/mol)
+CNNscore: 0.26881 
+CNNaffinity: 2.86768
+CNNvariance: 0.94477
+Intramolecular energy: -0.73390
+Term values, before weighting:
+## ox2_esm1_control_pose3 54.61708 539.08911 1.54825 48.60262 2.45190 0.00000
+Affinity: -5.53942 (kcal/mol)
+CNNscore: 0.32523 
+CNNaffinity: 3.26536
+CNNvariance: 0.46172
+Intramolecular energy: -0.59665
+Term values, before weighting:
+## ox2_esm1_control_pose4 66.99258 566.59094 1.05059 36.75489 1.36158 0.00000
+Affinity: -5.32554 (kcal/mol)
+CNNscore: 0.44476 
+CNNaffinity: 3.04403
+CNNvariance: 0.67867
+Intramolecular energy: -0.71623
+Term values, before weighting:
+## ox2_esm1_control_pose5 55.38228 540.38147 0.75409 41.71170 1.14685 0.00000
+Affinity: -5.37868 (kcal/mol)
+CNNscore: 0.39876 
+CNNaffinity: 3.31712
+CNNvariance: 0.42383
+Intramolecular energy: -0.64901
+Term values, before weighting:
+## ox2_esm1_control_pose6 52.65852 552.35016 1.41603 51.70083 1.66359 0.00000
+Affinity: -5.35244 (kcal/mol)
+CNNscore: 0.39533 
+CNNaffinity: 3.02561
+CNNvariance: 0.74895
+Intramolecular energy: -0.61692
+Term values, before weighting:
+## ox2_esm1_control_pose7 55.47903 556.34656 0.83160 40.74300 1.22338 0.00000
+Affinity: -5.17227 (kcal/mol)
+CNNscore: 0.30442 
+CNNaffinity: 3.09982
+CNNvariance: 0.69720
+Intramolecular energy: -0.79001
+Term values, before weighting:
+## ox2_esm1_control_pose8 59.14025 560.64124 0.97283 32.20282 1.31531 0.00000
+Affinity: -4.99886 (kcal/mol)
+CNNscore: 0.58006 
+CNNaffinity: 3.32728
+CNNvariance: 0.45649
+Intramolecular energy: -0.70535
+Term values, before weighting:
+## ox2_esm1_control_pose9 53.92255 518.92346 0.64335 46.56326 0.32195 0.00000
