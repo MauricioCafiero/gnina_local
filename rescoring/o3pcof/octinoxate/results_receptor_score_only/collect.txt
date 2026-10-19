@@ -1,0 +1,9 @@
+wrote results_receptor_score_only/gnina_scores.csv (40 poses)
+
+structure               n     CNNscore rank  CNNaffinity rk       vina rank
+orig_f12_o3pcof        10              1/10            2/10               -
+s2_esm2_control_o3pcof 10              1/10            1/10               -
+s3_esm2_f4_o3pcof      10              6/10            6/10               -
+s3_orig_f12_o3pcof     10              1/10            1/10               -
+
+rank 1 = the predicted pose scored best of the ten. Vina never managed better than 6th.
