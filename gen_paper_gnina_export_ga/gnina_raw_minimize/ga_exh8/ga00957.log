@@ -1,0 +1,63 @@
+              _             
+             (_)            
+   __ _ _ __  _ _ __   __ _ 
+  / _` | '_ \| | '_ \ / _` |
+ | (_| | | | | | | | | (_| |
+  \__, |_| |_|_|_| |_|\__,_|
+   __/ |                    
+  |___/                     
+
+gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+gnina is based on smina and AutoDock Vina.
+Please cite appropriately.
+
+WARNING: No GPU detected. CNN scoring will be slow.
+Recommend running with single model (--cnn fast)
+or without cnn scoring (--cnn_scoring=none).
+
+Commandline: /home/cafierom/python_linux/gnina/bin/gnina.bin -r receptor/sult1a3_2A3R_chainA_pap.pdb -l poses/ga_exh8/ga00957.sdf --minimize --cnn_scoring rescore --cpu 1 --out gnina_raw_minimize/ga_exh8/ga00957.sdf
+Affinity: -10.61863  -0.89136 (kcal/mol)
+RMSD: 0.18724
+CNNscore: 0.20530 
+CNNaffinity: 5.90260
+CNNvariance: 0.27348
+Affinity: -11.62354  -0.82656 (kcal/mol)
+RMSD: 1.27095
+CNNscore: 0.46461 
+CNNaffinity: 6.54032
+CNNvariance: 0.07746
+Affinity: -10.56477  -0.75431 (kcal/mol)
+RMSD: 0.18598
+CNNscore: 0.26084 
+CNNaffinity: 5.86839
+CNNvariance: 0.33816
+Affinity: -10.86715  -0.61483 (kcal/mol)
+RMSD: 0.31490
+CNNscore: 0.18374 
+CNNaffinity: 5.70866
+CNNvariance: 0.49709
+Affinity: -10.45703  -0.80185 (kcal/mol)
+RMSD: 0.14491
+CNNscore: 0.14295 
+CNNaffinity: 5.48384
+CNNvariance: 0.69691
+Affinity: -10.16650  -0.91608 (kcal/mol)
+RMSD: 0.15008
+CNNscore: 0.49742 
+CNNaffinity: 6.43055
+CNNvariance: 0.23899
+Affinity: -9.16422  -0.59304 (kcal/mol)
+RMSD: 0.07658
+CNNscore: 0.25400 
+CNNaffinity: 5.95394
+CNNvariance: 0.64517
+Affinity: -8.94568  -0.42679 (kcal/mol)
+RMSD: 0.18263
+CNNscore: 0.18560 
+CNNaffinity: 5.35321
+CNNvariance: 1.19425
+Affinity: -8.92112  -0.71955 (kcal/mol)
+RMSD: 0.63900
+CNNscore: 0.11761 
+CNNaffinity: 4.94202
+CNNvariance: 1.07655

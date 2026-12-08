@@ -1,0 +1,5 @@
+# Only the unpacked pose tree is derived -- it comes straight out of the
+# tarballs next to it. Everything else here is GNINA output from the Linux
+# box, which took hours of CPU and is NOT reproducible on this laptop
+# (no Apple Silicon GNINA build). It is committed on purpose.
+poses/

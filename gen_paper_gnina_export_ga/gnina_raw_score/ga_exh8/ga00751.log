@@ -1,0 +1,61 @@
+              _             
+             (_)            
+   __ _ _ __  _ _ __   __ _ 
+  / _` | '_ \| | '_ \ / _` |
+ | (_| | | | | | | | | (_| |
+  \__, |_| |_|_|_| |_|\__,_|
+   __/ |                    
+  |___/                     
+
+gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+gnina is based on smina and AutoDock Vina.
+Please cite appropriately.
+
+WARNING: No GPU detected. CNN scoring will be slow.
+Recommend running with single model (--cnn fast)
+or without cnn scoring (--cnn_scoring=none).
+
+Commandline: /home/cafierom/python_linux/gnina/bin/gnina.bin -r receptor/sult1a3_2A3R_chainA_pap.pdb -l poses/ga_exh8/ga00751.sdf --score_only --cnn_scoring rescore --cpu 1 --out gnina_raw_score/ga_exh8/ga00751.sdf
+## Name gauss(o=0,_w=0.5,_c=8) gauss(o=3,_w=2,_c=8) repulsion(o=0,_c=8) hydrophobic(g=0.5,_b=1.5,_c=8) non_dir_h_bond(g=-0.7,_b=0,_c=8) num_tors_div
+Affinity: -6.98030 (kcal/mol)
+CNNscore: 0.10904 
+CNNaffinity: 6.49119
+CNNvariance: 3.63474
+Intramolecular energy: -2.72982
+Term values, before weighting:
+## = 208.99243 2434.93213 17.24664 201.96492 3.66000 0.00000
+Affinity: -6.30265 (kcal/mol)
+CNNscore: 0.13596 
+CNNaffinity: 5.93732
+CNNvariance: 5.30123
+Intramolecular energy: -3.17779
+Term values, before weighting:
+## = 227.43318 2480.90381 19.66389 215.18288 2.37291 0.00000
+Affinity: -5.44736 (kcal/mol)
+CNNscore: 0.11497 
+CNNaffinity: 5.24174
+CNNvariance: 6.61440
+Intramolecular energy: -3.94757
+Term values, before weighting:
+## = 215.92245 2439.53076 20.11399 204.15828 1.66309 0.00000
+Affinity: -6.12604 (kcal/mol)
+CNNscore: 0.07579 
+CNNaffinity: 6.48506
+CNNvariance: 3.07027
+Intramolecular energy: -0.83682
+Term values, before weighting:
+## = 205.39848 2453.59595 19.02274 205.68814 2.96348 0.00000
+Affinity: -4.76084 (kcal/mol)
+CNNscore: 0.16036 
+CNNaffinity: 6.66117
+CNNvariance: 3.49049
+Intramolecular energy: -2.00538
+Term values, before weighting:
+## = 211.62811 2464.87793 22.64894 203.08859 2.91586 0.00000
+Affinity: -4.46752 (kcal/mol)
+CNNscore: 0.08639 
+CNNaffinity: 5.89054
+CNNvariance: 4.14773
+Intramolecular energy: -2.33826
+Term values, before weighting:
+## = 218.90346 2460.04150 23.02343 197.68579 2.31582 0.00000

@@ -1,0 +1,13 @@
+receptor : receptor/sult1a3_2A3R_chainA_pap.pdb
+mode     : score  (--score_only)
+CNN      : default_ensemble
+workers  : 8
+gnina    : gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+  exh32: 357 ensembles
+  ga_exh8: 1200 ensembles
+  pool_exh8: 2991 ensembles
+  reference_exh8: 58 ensembles
+total    : 4606 ensembles
+scoring done, 4606 ensembles
+34152 pose scores -> gnina_scores_score.csv
+done (score, CNN default_ensemble). copy gnina_scores_score.csv back to the Mac.

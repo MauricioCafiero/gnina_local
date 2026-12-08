@@ -1,0 +1,40 @@
+              _             
+             (_)            
+   __ _ _ __  _ _ __   __ _ 
+  / _` | '_ \| | '_ \ / _` |
+ | (_| | | | | | | | | (_| |
+  \__, |_| |_|_|_| |_|\__,_|
+   __/ |                    
+  |___/                     
+
+gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+gnina is based on smina and AutoDock Vina.
+Please cite appropriately.
+
+WARNING: No GPU detected. CNN scoring will be slow.
+Recommend running with single model (--cnn fast)
+or without cnn scoring (--cnn_scoring=none).
+
+Commandline: /home/cafierom/python_linux/gnina/bin/gnina.bin -r receptor/sult1a3_2A3R_chainA_pap.pdb -l poses/ga_exh8/ga00401.sdf --score_only --cnn_scoring rescore --cpu 1 --out gnina_raw_score/ga_exh8/ga00401.sdf
+## Name gauss(o=0,_w=0.5,_c=8) gauss(o=3,_w=2,_c=8) repulsion(o=0,_c=8) hydrophobic(g=0.5,_b=1.5,_c=8) non_dir_h_bond(g=-0.7,_b=0,_c=8) num_tors_div
+Affinity: -10.18199 (kcal/mol)
+CNNscore: 0.28055 
+CNNaffinity: 5.75349
+CNNvariance: 0.41507
+Intramolecular energy: -0.05783
+Term values, before weighting:
+## = 105.75807 1453.55127 2.62620 100.41476 2.01102 0.00000
+Affinity: -9.87327 (kcal/mol)
+CNNscore: 0.23396 
+CNNaffinity: 6.07133
+CNNvariance: 0.17985
+Intramolecular energy: -0.33907
+Term values, before weighting:
+## = 97.30166 1441.80225 3.20950 96.53332 2.98249 0.00000
+Affinity: -9.83784 (kcal/mol)
+CNNscore: 0.39549 
+CNNaffinity: 6.01343
+CNNvariance: 0.11659
+Intramolecular energy: -0.03628
+Term values, before weighting:
+## = 96.85227 1489.96826 1.82472 89.28201 0.95764 0.00000

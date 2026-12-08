@@ -1,0 +1,17 @@
+receptor : receptor/sult1a3_2A3R_chainA_pap.pdb
+mode     : minimize  (--minimize)
+CNN      : default_ensemble
+workers  : 8
+gnina    : gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+  exh32: 357 ensembles
+  ga_exh8: 1200 ensembles
+  pool_exh8: 2991 ensembles
+  reference_exh8: 58 ensembles
+total    : 4606 ensembles
+scoring done, 4606 ensembles
+34158 pose scores -> gnina_scores_minimize.csv
+done (minimize, CNN default_ensemble). copy gnina_scores_minimize.csv back to the Mac.
+ALSO copy back gnina_raw_minimize -- the minimized poses have moved, so the
+coordinates are needed to recompute centroid distances and re-apply
+the 6 A in-site filter. For MODE=score the poses are unchanged, so
+the CSV alone is enough.

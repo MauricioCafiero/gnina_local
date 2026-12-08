@@ -1,0 +1,26 @@
+{
+  "pdb_id": "2A3R",
+  "chain": "A",
+  "center": [
+    50.536,
+    117.105,
+    -1.369
+  ],
+  "box_edge": 16.0,
+  "center_definition": "centroid of crystal dopamine (LDP) heavy atoms, chain A",
+  "cofactor_kept": "A3P",
+  "receptor_pdb": "receptor/sult1a3_2A3R_chainA_pap.pdb",
+  "reference_ligand_pdb": "receptor/ldp_crystal_chainA.pdb",
+  "box_edge_rationale": "16 A cube. Validated by dopamine self-redocking: top-pose RMSD 1.80 A at 16 A vs 9.17 A at 20-22 A. The 2A3R chain-A surface groove (Tyr76/Val77/Val79/Pro80/Val84/Glu89/Pro90/Thr95/Val243) sits 8.94 A from this centre and scores within 0.02 kcal/mol of the true site, so any box with a half-edge >= 9 A (edge >= 18 A) lets ligands occupy it. A 22 A box gave 31-heavy-atom ligands 2-3 kcal/mol of spurious score by sprawling out of the catechol pocket; Vina score noise on repeat runs is 0.04.",
+  "site_radius": 6.0,
+  "site_radius_rationale": "A pose counts as in-site when its heavy-atom centroid lies within 6 A of the box centre. Belt-and-braces alongside the 16 A box.",
+  "validation": {
+    "method": "self-redocking of the crystal ligand (dopamine/LDP, chain A)",
+    "top_pose_rmsd_A": 1.8,
+    "best_of_9_rmsd_A": 0.74,
+    "score_reproducibility_sd_kcal": 0.014,
+    "score_reproducibility_spread_kcal": 0.04,
+    "contacts": "His108 2.68 A, Lys106 3.09 A, Glu146 1.79 A, PAP(A3P) 3.96 A",
+    "note": "no enrichment benchmark: the available decoy set is LLM-labelled and unverified, so it contains no trustworthy negatives"
+  }
+}
